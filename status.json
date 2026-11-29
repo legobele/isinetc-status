@@ -1,11 +1,11 @@
 {
   "name": "isiNET",
-  "generated_at": "2026-11-29T19:14:37.553892+00:00",
+  "generated_at": "2026-11-29T23:55:14.488121+00:00",
   "current": {
     "status": "up",
-    "checked_at": "2026-11-29T19:14:36Z",
+    "checked_at": "2026-11-29T23:55:13Z",
     "http_code": 200,
-    "response_ms": 402
+    "response_ms": 399
   },
   "targets": {
     "portal": {
@@ -13,7 +13,7 @@
       "url": "https://isipr.net/AIM/Login.aspx",
       "status": "up",
       "http_code": 200,
-      "response_ms": 402,
+      "response_ms": 399,
       "uptime_24h": 100.0,
       "uptime_7d": 97.3,
       "uptime_30d": 99.64,
@@ -24,7 +24,7 @@
       "url": "https://portal.isipr.net/",
       "status": "up",
       "http_code": 200,
-      "response_ms": 351,
+      "response_ms": 349,
       "uptime_24h": 100.0,
       "uptime_7d": 97.3,
       "uptime_30d": 99.88,
@@ -35,7 +35,7 @@
       "url": "https://isipr.net/",
       "status": "up",
       "http_code": 200,
-      "response_ms": 249,
+      "response_ms": 258,
       "uptime_24h": 100.0,
       "uptime_7d": 97.3,
       "uptime_30d": 99.76,
@@ -46,7 +46,7 @@
       "url": "https://isinet.app/",
       "status": "down",
       "http_code": 0,
-      "response_ms": 150,
+      "response_ms": 149,
       "uptime_24h": 0.0,
       "uptime_7d": 0.0,
       "uptime_30d": 0.0,
@@ -1859,7 +1859,7 @@
       {
         "d": "2026-11-29",
         "uptime": 0.0,
-        "down_min": 90
+        "down_min": 105
       }
     ]
   },
@@ -1867,7 +1867,7 @@
     {
       "target": "isinetapp",
       "started_at": "2026-09-29T13:59:24Z",
-      "down_checks": 1898,
+      "down_checks": 1899,
       "ended_at": null,
       "target_name": "isinet.app",
       "url": "https://isinet.app/",
@@ -2138,9 +2138,37 @@
   "uptime_24h": 100.0,
   "uptime_7d": 97.3,
   "uptime_30d": 99.64,
-  "uptime_90d": 98.95,
-  "total_checks": 2200,
+  "uptime_90d": 98.96,
+  "total_checks": 2201,
   "recent": [
+    {
+      "t": "2026-11-29T23:55:13Z",
+      "up": true,
+      "code": 200,
+      "ms": 399,
+      "targets": {
+        "portal": {
+          "up": true,
+          "code": 200,
+          "ms": 399
+        },
+        "uptime": {
+          "up": true,
+          "code": 200,
+          "ms": 349
+        },
+        "site": {
+          "up": true,
+          "code": 200,
+          "ms": 258
+        },
+        "isinetapp": {
+          "up": false,
+          "code": 0,
+          "ms": 149
+        }
+      }
+    },
     {
       "t": "2026-11-29T19:14:36Z",
       "up": true,
@@ -3790,34 +3818,6 @@
           "up": false,
           "code": 0,
           "ms": 224
-        }
-      }
-    },
-    {
-      "t": "2026-11-19T04:31:41Z",
-      "up": true,
-      "code": 200,
-      "ms": 861,
-      "targets": {
-        "portal": {
-          "up": true,
-          "code": 200,
-          "ms": 861
-        },
-        "uptime": {
-          "up": true,
-          "code": 200,
-          "ms": 501
-        },
-        "site": {
-          "up": true,
-          "code": 200,
-          "ms": 373
-        },
-        "isinetapp": {
-          "up": false,
-          "code": 0,
-          "ms": 217
         }
       }
     }
